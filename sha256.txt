@@ -1,0 +1,2 @@
+3721fd4a8216c7ca04b2e41f160ea5dd62de17e2e96d62b24851caed270061ad  out/geoip.dat
+c39de929e42ad196cab252bc99b36abbfb6f919c4a9202b4833eae3a0d36d565  out/geosite.dat
